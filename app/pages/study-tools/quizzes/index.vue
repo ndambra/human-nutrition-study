@@ -3,6 +3,7 @@ const quizzes = [
   { title: "Protein", subtitle: "Nutrition Metabolism", link: "protein" },
   { title: "Lipids", subtitle: "Nutrition Metabolism", link: "lipids" },
   { title: "Vitamins", subtitle: "Nutrition Metabolism", link: "vitamins" },
+  { title: "Minerals", subtitle: "Nutrition Metabolism", link: "minerals" },
 ];
 
 function navigate(link: string) {
