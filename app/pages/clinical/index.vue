@@ -11,7 +11,9 @@ const items = [
       color="primary"
       class="pa-8"
     >
-      <v-card-title class="text-center">Clinical Nutrition</v-card-title>
+      <v-card-title class="text-center">
+        Clinical Nutrition
+      </v-card-title>
       <v-card-text>
         <v-btn
           v-for="item in items"

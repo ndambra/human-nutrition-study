@@ -7,10 +7,9 @@
     <v-card variant="outlined">
       <v-card-title>Quick Facts</v-card-title>
       <v-card-text>
-      
         <v-row>
-           <v-col cols="6">
-            <v-card variant="tonal" >
+          <v-col cols="6">
+            <v-card variant="tonal">
               <v-card-text class="text-left">
                 <ul>
                   <li>riboflavin = ribose + flavus</li>
@@ -21,7 +20,7 @@
             </v-card>
           </v-col>
           <v-col cols="6">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>RDA</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -52,7 +51,6 @@
                   <li>Broccoli, spinach, mushrooms</li>
                   <li>Fortified, ready-to-eat breakfast cereals</li>
                 </ul>
-                
               </v-card-text>
             </v-card>
           </v-col>
@@ -60,9 +58,7 @@
             <v-card variant="tonal" class="text-left">
               <v-card-title>Bioavailability</v-card-title>
               <v-card-text>
-                <ul>
-
-                </ul>
+                <ul />
               </v-card-text>
             </v-card>
           </v-col>
@@ -76,7 +72,7 @@
                   Riboflavin attached to proteins is freed by stomach HCl and gastric/intestinal enzymatic hydrolysis
                 </div>
                 <div>
-                 FAD and FMN are further digested to free riboflavin
+                  FAD and FMN are further digested to free riboflavin
                 </div>
                 <div>
                   Free riboflavin is absorbed into enterocyte via <strong>sodium-dependent carrier</strong>
@@ -94,7 +90,8 @@
                 <div>
                   Primary metabolite found in urine (60-70%)
                 </div>
-                <div>Noticable in urine after oral ingestion (bright yellow)
+                <div>
+                  Noticable in urine after oral ingestion (bright yellow)
                 </div>
               </v-card-text>
             </v-card>
@@ -129,15 +126,15 @@
             <v-card variant="tonal">
               <v-card-title>Product niacin</v-card-title>
               <v-card-text class="text-left">
-               FAD is required for the conversion of tryptophan to niacin
+                FAD is required for the conversion of tryptophan to niacin
               </v-card-text>
             </v-card>
           </v-col>
           <v-col>
             <v-card variant="tonal">
               <v-card-title>B<sub>6</sub> function</v-card-title>
-              <v-card-text >
-               FMN is important in B<sub>6</sub> function
+              <v-card-text>
+                FMN is important in B<sub>6</sub> function
               </v-card-text>
             </v-card>
           </v-col>
@@ -145,7 +142,7 @@
       </v-card-text>
     </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Deficiency/Toxicity</v-card-title>
       <v-card-text>
         <v-row>
@@ -158,7 +155,7 @@
           </v-col>
           <v-col cols="4">
             <v-card variant="tonal">
-              <v-card-title></v-card-title>
+              <v-card-title />
               <v-card-text>Clinical features</v-card-text>
               <v-card-text>
                 <ul>
@@ -176,7 +173,7 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
   </v-container>
 </template>
 

@@ -13,8 +13,8 @@ const items = [
     desc: "Intermediate density",
     comp: "triglyceride/cholesterol",
   },
-  { title: "LDL", desc: 'Low density; "bad"', comp: "cholesterol" },
-  { title: "HDL", desc: 'High density; "good"', comp: "protein" },
+  { title: "LDL", desc: "Low density; \"bad\"", comp: "cholesterol" },
+  { title: "HDL", desc: "High density; \"good\"", comp: "protein" },
 ];
 </script>
 

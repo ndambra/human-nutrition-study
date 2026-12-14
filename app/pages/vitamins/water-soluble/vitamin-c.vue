@@ -34,7 +34,7 @@
         </v-row>
         <v-row>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>RDA</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -63,7 +63,6 @@
                   <li>80-90% as <strong>ascorbic acid</strong></li>
                   <li>10-20% as <strong>dehydroascorbic acid</strong></li>
                 </ul>
-                
               </v-card-text>
             </v-card>
           </v-col>
@@ -187,13 +186,13 @@
       </v-card-text>
     </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Deficiency</v-card-title>
       <v-card-text>
         <v-row>
           <v-col cols="4">
             <v-card variant="tonal">
-              <v-card-text>intake <10 mg daily </v-card-text>
+              <v-card-text>intake &lt; 10 mg daily </v-card-text>
             </v-card>
           </v-col>
           <v-col cols="4">
@@ -208,9 +207,9 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Toxicity</v-card-title>
       <v-card-text>
         <v-row>
@@ -231,7 +230,7 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
   </v-container>
 </template>
 

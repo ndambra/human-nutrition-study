@@ -95,9 +95,15 @@ const gadAntibodies = [
           v-for="item in typeTests"
           :key="item.test"
         >
-          <td class="pa-1">{{ item.test }}</td>
-          <td class="pa-1">{{ item.one }}</td>
-          <td class="pa-1">{{ item.two }}</td>
+          <td class="pa-1">
+            {{ item.test }}
+          </td>
+          <td class="pa-1">
+            {{ item.one }}
+          </td>
+          <td class="pa-1">
+            {{ item.two }}
+          </td>
         </tr>
       </tbody>
     </v-table>

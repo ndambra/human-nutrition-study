@@ -7,10 +7,9 @@
     <v-card variant="outlined">
       <v-card-title>Quick Facts</v-card-title>
       <v-card-text>
-      
         <v-row>
-           <v-col cols="6">
-            <v-card variant="tonal" >
+          <v-col cols="6">
+            <v-card variant="tonal">
               <v-card-title>Biologically active forms</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -21,7 +20,7 @@
             </v-card>
           </v-col>
           <v-col cols="6">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>RDA</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -51,7 +50,6 @@
                   <li>Meats, especially pork</li>
                   <li>Nuts</li>
                 </ul>
-                
               </v-card-text>
             </v-card>
           </v-col>
@@ -59,9 +57,7 @@
             <v-card variant="tonal" class="text-left">
               <v-card-title>Bioavailability</v-card-title>
               <v-card-text>
-                <ul>
-
-                </ul>
+                <ul />
               </v-card-text>
             </v-card>
           </v-col>
@@ -75,7 +71,7 @@
                   TDP digested into free form first
                 </div>
                 <div>
-                 Low concentrations absorbed into enterocyte via Na<sup>+</sup>-K<sup>+</sup>-pump
+                  Low concentrations absorbed into enterocyte via Na<sup>+</sup>-K<sup>+</sup>-pump
                 </div>
                 <div>
                   High concentrattions absorbed into enterocyte via passive diffusion
@@ -117,7 +113,7 @@
           <v-col>
             <v-card variant="tonal">
               <v-card-title>ATP synthesis</v-card-title>
-              <v-card-text></v-card-text>
+              <v-card-text />
             </v-card>
           </v-col>
           <v-col>
@@ -140,7 +136,7 @@
       </v-card-text>
     </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Deficiency</v-card-title>
       <v-card-text>
         <v-row>
@@ -165,7 +161,7 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
   </v-container>
 </template>
 

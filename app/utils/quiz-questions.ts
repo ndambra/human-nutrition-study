@@ -240,7 +240,7 @@ const lipids: QuizQuestion[] = [
   },
   {
     question:
-      'LDL-cholesterol is often termed "bad cholesterol" because it has been linked to atherogenic fatty plaque formation.',
+      "LDL-cholesterol is often termed \"bad cholesterol\" because it has been linked to atherogenic fatty plaque formation.",
     opts: ["true", "false"],
     answer: "true",
   },
@@ -608,7 +608,7 @@ const minerals: QuizQuestion[] = [
   {
     question: "Excess dietary iron can decrease copper absorption?",
     opts: ["True", "False"],
-    answer: "False",
+    answer: "True",
   },
   {
     question:
@@ -619,7 +619,7 @@ const minerals: QuizQuestion[] = [
       "copper and iron",
       "none of the above",
     ],
-    answer: "",
+    answer: "copper and iron",
   },
   {
     question:

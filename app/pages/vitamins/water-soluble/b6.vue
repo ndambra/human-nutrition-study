@@ -7,10 +7,9 @@
     <v-card variant="outlined">
       <v-card-title>Quick Facts</v-card-title>
       <v-card-text>
-      
         <v-row>
           <v-col cols="6">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Pyridoxine (PN)</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -20,7 +19,7 @@
             </v-card>
           </v-col>
           <v-col cols="6">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Pyridoxal (PL)</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -30,7 +29,7 @@
             </v-card>
           </v-col>
           <v-col cols="6">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Pyridoxamine (PM)</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -40,7 +39,7 @@
             </v-card>
           </v-col>
           <v-col cols="6">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Pyridoxine 5'-Phosphate (PNP)</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -50,7 +49,7 @@
             </v-card>
           </v-col>
           <v-col cols="6">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Pyridoxal 5'-Phosphate (PLP)</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -60,14 +59,13 @@
             </v-card>
           </v-col>
           <v-col cols="6">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Pyridoxamine 5'-Phosphate (PMP)</v-card-title>
-              <v-card-text class="text-left">
-              </v-card-text>
+              <v-card-text class="text-left" />
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>AI</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -164,36 +162,32 @@
           <v-col>
             <v-card variant="tonal">
               <v-card-title>Synthesis of heme</v-card-title>
-              <v-card-text>
-              </v-card-text>
+              <v-card-text />
             </v-card>
           </v-col>
           <v-col>
             <v-card variant="tonal">
               <v-card-title>Synthesis of niacin from tryptophan</v-card-title>
-              <v-card-text>
-              </v-card-text>
+              <v-card-text />
             </v-card>
           </v-col>
           <v-col>
             <v-card variant="tonal">
               <v-card-title>Methionine cycle</v-card-title>
-              <v-card-text>
-              </v-card-text>
+              <v-card-text />
             </v-card>
           </v-col>
           <v-col>
             <v-card variant="tonal">
               <v-card-title>homocysteine to cysteine</v-card-title>
-              <v-card-text>
-              </v-card-text>
+              <v-card-text />
             </v-card>
           </v-col>
         </v-row>
       </v-card-text>
     </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Deficiency</v-card-title>
       <v-card-text>
         <v-row>
@@ -213,9 +207,9 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Toxicity</v-card-title>
       <v-card-text>
         <v-row>
@@ -235,7 +229,7 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
   </v-container>
 </template>
 

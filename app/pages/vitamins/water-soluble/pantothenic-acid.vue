@@ -7,17 +7,16 @@
     <v-card variant="outlined">
       <v-card-title>Quick Facts</v-card-title>
       <v-card-text>
-      
         <v-row>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-text class="text-left">
                 pantothenate
               </v-card-text>
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-text class="text-left">
                 <ul>
                   <li>Widely distributed in all plant and animal foods (deficiency unlikely)</li>
@@ -27,7 +26,7 @@
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-text class="text-left">
                 <ul>
                   <li>Typically used to synthesize CoA and acyl carrier protein (ACP)</li>
@@ -36,7 +35,7 @@
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>AI</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -71,9 +70,7 @@
           <v-col cols="6">
             <v-card variant="tonal" class="text-left">
               <v-card-title>Bioavailability</v-card-title>
-              <v-card-text>
-
-              </v-card-text>
+              <v-card-text />
             </v-card>
           </v-col>
         </v-row>
@@ -86,10 +83,10 @@
                   CoA hydrolyzed to pantothenic acid before absorption
                 </div>
                 <div>
-                 Low concentrations absorbed by <strong>sodium-dependent process</strong>
+                  Low concentrations absorbed by <strong>sodium-dependent process</strong>
                 </div>
                 <div>
-                 High concentrations absorbed by <strong>passive diffusion</strong>
+                  High concentrations absorbed by <strong>passive diffusion</strong>
                 </div>
                 <div>
                   Most pantothenic acid in blood found in RBCs
@@ -160,7 +157,7 @@
       </v-card-text>
     </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Deficiency/Toxicity</v-card-title>
       <v-card-text>
         <v-row>
@@ -184,7 +181,7 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
   </v-container>
 </template>
 

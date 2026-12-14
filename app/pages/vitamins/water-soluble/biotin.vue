@@ -7,10 +7,9 @@
     <v-card variant="outlined">
       <v-card-title>Quick Facts</v-card-title>
       <v-card-text>
-      
         <v-row>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Active form</v-card-title>
               <v-card-text class="text-left">
                 biocytin (in 4 carboxylases)
@@ -18,21 +17,21 @@
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-text class="text-left">
                 <strong>avidin</strong> = protein in raw egg whites; binds to biotin and inhibits absorption
               </v-card-text>
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-text class="text-left">
                 Intestinal flora produces a small amount
               </v-card-text>
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>AI</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -88,7 +87,7 @@
                   Proteins contain biotin -> biocytin -> free biotin ready for absorption via <strong>Na<sup>+</sup>-dependent process</strong>
                 </div>
                 <div>
-                 High concentrations absorbed by <strong>passive diffusion</strong>
+                  High concentrations absorbed by <strong>passive diffusion</strong>
                 </div>
                 <div>
                   80% of biotin is free in blood; some bound to proteins
@@ -136,7 +135,7 @@
       </v-card-text>
     </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Deficiency/Toxicity</v-card-title>
       <v-card-text>
         <v-row>
@@ -160,7 +159,7 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
   </v-container>
 </template>
 

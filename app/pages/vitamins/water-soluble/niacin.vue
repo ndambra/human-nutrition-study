@@ -7,10 +7,9 @@
     <v-card variant="outlined">
       <v-card-title>Quick Facts</v-card-title>
       <v-card-text>
-      
         <v-row>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-text class="text-left">
                 <ul>
                   <li><strong>Nicotinic acid</strong> - required for synthesis of NAD<sup>+</sup> and NADP<sup>+</sup></li>
@@ -20,7 +19,7 @@
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Active forms</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -31,7 +30,7 @@
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>Niacin Equivalents</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -42,7 +41,7 @@
             </v-card>
           </v-col>
           <v-col cols="4">
-            <v-card variant="tonal" >
+            <v-card variant="tonal">
               <v-card-title>RDA</v-card-title>
               <v-card-text class="text-left">
                 <ul>
@@ -71,7 +70,6 @@
                   <li>Peanuts</li>
                   <li>Enriched grain products</li>
                 </ul>
-                
               </v-card-text>
             </v-card>
           </v-col>
@@ -80,7 +78,8 @@
               <v-card-title>Bioavailability</v-card-title>
               <v-card-text>
                 <ul>
-                  <li>Niacin in some plant foods (corn, wheat & sorghum etc.) is bound to carbohydrates or peptides that are not readily bioavailable (<10-30%)
+                  <li>
+                    Niacin in some plant foods (corn, wheat & sorghum etc.) is bound to carbohydrates or peptides that are not readily bioavailable (&lt;10-30%)
                   </li>
                   <li>Corn-based diets have low tryptophan content</li>
                 </ul>
@@ -97,10 +96,10 @@
                   Glycohydrolase converts NAD+ or NADP+ into nicotinamide before absorption
                 </div>
                 <div>
-                 Into enterocyte via <strong>active sodium-dependent pump</strong> for low concentrations
+                  Into enterocyte via <strong>active sodium-dependent pump</strong> for low concentrations
                 </div>
                 <div>
-                 Into enterocyte via <strong>passive diffusion</strong> for high concentrations
+                  Into enterocyte via <strong>passive diffusion</strong> for high concentrations
                 </div>
                 <div>
                   Niacin utilized in enterocyte or transported to liver
@@ -151,15 +150,15 @@
             <v-card variant="tonal">
               <v-card-title>Synthesis of cholesterol and FAs</v-card-title>
               <v-card-text class="text-left">
-               NADPH used in synthesis of cholesterol, fatty acids, deoxynucleotides, and steroid hormones
+                NADPH used in synthesis of cholesterol, fatty acids, deoxynucleotides, and steroid hormones
               </v-card-text>
             </v-card>
           </v-col>
           <v-col>
             <v-card variant="tonal">
               <v-card-title>Reduce DHAA to AA</v-card-title>
-              <v-card-text >
-               NADPH reduces DHAA to AA
+              <v-card-text>
+                NADPH reduces DHAA to AA
               </v-card-text>
             </v-card>
           </v-col>
@@ -167,7 +166,7 @@
       </v-card-text>
     </v-card>
 
-     <v-card class="mt-3" variant="outlined">
+    <v-card class="mt-3" variant="outlined">
       <v-card-title>Deficiency/Toxicity</v-card-title>
       <v-card-text>
         <v-row>
@@ -193,7 +192,7 @@
           </v-col>
         </v-row>
       </v-card-text>
-     </v-card>
+    </v-card>
   </v-container>
 </template>
 

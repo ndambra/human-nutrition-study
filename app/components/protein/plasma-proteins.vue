@@ -3,7 +3,7 @@ import AppCard from "../ui/app-card.vue";
 
 const albumin = [
   { title: "- 55% of total plasma proteins" },
-  { title: "- nonspecific transport protein (FA, calcium, zinc)"}
+  { title: "- nonspecific transport protein (FA, calcium, zinc)" },
 ];
 </script>
 

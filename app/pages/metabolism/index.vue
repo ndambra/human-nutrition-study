@@ -32,7 +32,9 @@
       </v-btn>
     </v-row>
     <v-row>
-      <h2 class="mx-auto">Macronutrients</h2>
+      <h2 class="mx-auto">
+        Macronutrients
+      </h2>
     </v-row>
     <v-row>
       <v-col>
@@ -76,7 +78,9 @@
       </v-col>
     </v-row>
     <v-row>
-      <h2 class="mx-auto">Micronutrients</h2>
+      <h2 class="mx-auto">
+        Micronutrients
+      </h2>
     </v-row>
     <v-row>
       <v-col>

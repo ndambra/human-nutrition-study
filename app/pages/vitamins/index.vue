@@ -1,22 +1,22 @@
 <script setup lang="ts">
 const waterSoluble = [
-  {title: "Vitamin C", link: "/vitamins/water-soluble/vitamin-c"},
-  {title: "Thiamin", link: "/vitamins/water-soluble/thiamin"},
-  {title: "Riboflavin", link: "/vitamins/water-soluble/riboflavin"},
-  {title: "Vitamin B6", link: "/vitamins/water-soluble/b6"},
-  {title: "Vitamin B12", link: "/vitamins/water-soluble"},
-  {title: "Folate", link: "/vitamins/water-soluble"},
-  {title: "Biotin", link: "/vitamins/water-soluble/biotin"},
-  {title: "Niacin", link: "/vitamins/water-soluble/niacin"},
-  {title: "Panthothenic acid", link: "/vitamins/water-soluble/pantothenic-acid"},
-]
+  { title: "Vitamin C", link: "/vitamins/water-soluble/vitamin-c" },
+  { title: "Thiamin", link: "/vitamins/water-soluble/thiamin" },
+  { title: "Riboflavin", link: "/vitamins/water-soluble/riboflavin" },
+  { title: "Vitamin B6", link: "/vitamins/water-soluble/b6" },
+  { title: "Vitamin B12", link: "/vitamins/water-soluble" },
+  { title: "Folate", link: "/vitamins/water-soluble" },
+  { title: "Biotin", link: "/vitamins/water-soluble/biotin" },
+  { title: "Niacin", link: "/vitamins/water-soluble/niacin" },
+  { title: "Panthothenic acid", link: "/vitamins/water-soluble/pantothenic-acid" },
+];
 
 const fatSoluble = [
-  {title:"Vitamin A", link: ""},
-  {title:"Vitamin D", link: ""},
-  {title:"Vitamin E", link: ""},
-  {title:"Vitamin K", link: ""},
-]
+  { title: "Vitamin A", link: "" },
+  { title: "Vitamin D", link: "" },
+  { title: "Vitamin E", link: "" },
+  { title: "Vitamin K", link: "" },
+];
 </script>
 
 <template>
@@ -25,9 +25,9 @@ const fatSoluble = [
     <v-row>
       <v-col cols="12">
         <v-card
-            variant="outlined"
-            rounded="lg"
-          >
+          variant="outlined"
+          rounded="lg"
+        >
           <v-card-title>Water-soluble</v-card-title>
           <v-card-text>
             <v-row>
@@ -63,8 +63,19 @@ const fatSoluble = [
             </v-row>
             <!-- <v-divider /> -->
             <v-row>
-              <v-col v-for="wsVitamin in waterSoluble" cols="4">
-                <v-btn variant="outlined" color="secondary" block :to="wsVitamin.link">{{ wsVitamin.title }}</v-btn>
+              <v-col
+                v-for="wsVitamin in waterSoluble"
+                :key="wsVitamin.title"
+                cols="4"
+              >
+                <v-btn
+                  variant="outlined"
+                  color="secondary"
+                  block
+                  :to="wsVitamin.link"
+                >
+                  {{ wsVitamin.title }}
+                </v-btn>
               </v-col>
             </v-row>
           </v-card-text>
@@ -72,14 +83,20 @@ const fatSoluble = [
       </v-col>
       <v-col cols="12">
         <v-card
-            variant="outlined"
-            rounded="lg"
-          >
+          variant="outlined"
+          rounded="lg"
+        >
           <v-card-title>Fat-soluble</v-card-title>
           <v-card-text>
             <v-row>
-              <v-col v-for="fsVitamin in fatSoluble" cols="4">
-                <v-btn variant="outlined" color="primary">{{ fsVitamin.title }}</v-btn>
+              <v-col
+                v-for="fsVitamin in fatSoluble"
+                :key="fsVitamin.title"
+                cols="4"
+              >
+                <v-btn variant="outlined" color="primary">
+                  {{ fsVitamin.title }}
+                </v-btn>
               </v-col>
             </v-row>
           </v-card-text>
