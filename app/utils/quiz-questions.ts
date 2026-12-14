@@ -330,13 +330,13 @@ const vitamins: QuizQuestion[] = [
   {
     question: "A major role for thiamin is:",
     opts: [
-      "enenergy transformationergy transformation",
+      "energy transformation",
       "blood coagulation",
       "collagen formation",
       "erythrocyte synthesis",
       "none of the above",
     ],
-    answer: "",
+    answer: "energy transformation",
   },
   {
     question: "Why may alcoholics cause thiamin deficiency?",

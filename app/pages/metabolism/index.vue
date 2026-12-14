@@ -75,6 +75,37 @@
         </v-btn>
       </v-col>
     </v-row>
+    <v-row>
+      <h2 class="mx-auto">Micronutrients</h2>
+    </v-row>
+    <v-row>
+      <v-col>
+        <v-btn
+          to="/vitamins"
+          rounded="lg"
+          size="x-large"
+          height="70"
+          width="240"
+          color="secondary"
+          class="font-weight-bold"
+        >
+          Vitamins
+        </v-btn>
+      </v-col>
+      <v-col>
+        <v-btn
+          to="/minerals"
+          rounded="lg"
+          size="x-large"
+          height="70"
+          width="240"
+          color="secondary"
+          class="font-weight-bold"
+        >
+          Minerals
+        </v-btn>
+      </v-col>
+    </v-row>
   </v-container>
 </template>
 
