@@ -1,5 +1,7 @@
 import vuetify, { transformAssetUrls } from "vite-plugin-vuetify";
 
+import "./shared/types/env";
+
 export default defineNuxtConfig({
   compatibilityDate: "2026-09-02",
   devtools: { enabled: true },
