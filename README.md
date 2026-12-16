@@ -21,7 +21,28 @@ Features
 - create database for users, flashcards, and quizzes
 - create homepage: what should go there?
 
-## How to use
+## Setup
 
-- clone repo to local directory
-- run `npm install` inside root directory
+Clone repo to local directory
+
+Make sure to install dependencies:
+
+```bash
+npm install
+```
+
+## Development Server
+
+Start the development server on `http://localhost:300`:
+
+```bash
+npm run dev
+```
+
+## Production
+
+Build the application for production
+
+```bash
+npm run build
+```

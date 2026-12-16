@@ -45,6 +45,8 @@ The app has several repeated presentation patterns and route/state patterns, but
 
 4. Create a registry object whose keys are the study-set IDs and whose values are typed arrays. satisfies checks each value while preserving the literal keys, so TypeScript can derive a union of valid IDs:
 
+<!-- eslint-skip -->
+
 ```js
 const flashcardSets = {
   protein,
