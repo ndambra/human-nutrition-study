@@ -40,7 +40,7 @@ const { banner } = defineProps<BannerProps>();
         :append-icon="banner.leftBtn.icon"
         :to="banner.leftBtn.link"
       >
-        {{  banner.leftBtn.text }}
+        {{ banner.leftBtn.text }}
       </v-btn>
       <v-btn
         v-if="banner.rightBtn"
