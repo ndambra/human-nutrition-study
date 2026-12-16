@@ -1,116 +1,53 @@
-<script lang="ts" setup></script>
+<script setup lang="ts">
+import TopicCard from "~/components/ui/cards/topic-card.vue";
+import WelcomeBanner from "~/components/ui/welcome-banner.vue";
+import { banner, topicGroups } from "~/utils/metabolism/metabolism-consts";
+</script>
 
 <template>
-  <v-container class="w-75">
-    <v-row>
-      <h1 class="mx-auto">
-        Nutrient Metabolism
-      </h1>
-    </v-row>
-    <v-row class="d-flex justify-space-evenly">
-      <v-btn
-        to="/digestion"
-        rounded="lg"
-        size="x-large"
-        height="70"
-        width="240"
-        color="secondary"
-        class="font-weight-bold"
-      >
-        Digestion
-      </v-btn>
-      <v-btn
-        to="/absorption"
-        rounded="lg"
-        size="x-large"
-        height="70"
-        width="240"
-        color="secondary"
-        class="font-weight-bold"
-      >
-        Absorption
-      </v-btn>
-    </v-row>
-    <v-row>
-      <h2 class="mx-auto">
-        Macronutrients
-      </h2>
-    </v-row>
-    <v-row>
-      <v-col>
-        <v-btn
-          to="/carbohydrates"
-          rounded="lg"
-          size="x-large"
-          height="70"
-          width="240"
-          color="secondary"
-          class="font-weight-bold"
+  <v-container class="metabolism-page py-7 py-md-10 px-4 px-md-8">
+    <WelcomeBanner :banner="banner" />
+
+    <section
+      v-for="group in topicGroups"
+      :key="group.title"
+      class="topic-section mt-9 mt-md-12"
+      :aria-label="group.title"
+    >
+      <div class="section-heading mb-5">
+        <div>
+          <h2 class="text-h5 font-weight-bold">
+            {{ group.title }}
+          </h2>
+          <p class="text-body-2 text-medium-emphasis mt-1">
+            {{ group.description }}
+          </p>
+        </div>
+      </div>
+
+      <v-row>
+        <v-col
+          v-for="topic in group.topics"
+          :key="topic.title"
+          cols="12"
+          :md="group.topics.length === 2 ? 6 : 4"
         >
-          Carbohydrates
-        </v-btn>
-      </v-col>
-      <v-col>
-        <v-btn
-          to="/lipids"
-          rounded="lg"
-          size="x-large"
-          height="70"
-          width="240"
-          color="secondary"
-          class="font-weight-bold"
-        >
-          Lipids
-        </v-btn>
-      </v-col>
-      <v-col>
-        <v-btn
-          to="/protein"
-          rounded="lg"
-          size="x-large"
-          height="70"
-          width="240"
-          color="secondary"
-          class="font-weight-bold"
-        >
-          Protein
-        </v-btn>
-      </v-col>
-    </v-row>
-    <v-row>
-      <h2 class="mx-auto">
-        Micronutrients
-      </h2>
-    </v-row>
-    <v-row>
-      <v-col>
-        <v-btn
-          to="/vitamins"
-          rounded="lg"
-          size="x-large"
-          height="70"
-          width="240"
-          color="secondary"
-          class="font-weight-bold"
-        >
-          Vitamins
-        </v-btn>
-      </v-col>
-      <v-col>
-        <v-btn
-          to="/minerals"
-          rounded="lg"
-          size="x-large"
-          height="70"
-          width="240"
-          color="secondary"
-          class="font-weight-bold"
-        >
-          Minerals
-        </v-btn>
-      </v-col>
-    </v-row>
+          <TopicCard :topic="topic" />
+        </v-col>
+      </v-row>
+    </section>
   </v-container>
 </template>
 
-<style></style>
+<style scoped>
+.metabolism-page {
+  max-width: 1440px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+</style>

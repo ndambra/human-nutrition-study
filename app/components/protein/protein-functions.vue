@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import AppCard from "../ui/app-card.vue";
+import AppCard from "../ui/cards/app-card.vue";
 import Hormones from "./hormones.vue";
 import PlasmaProteins from "./plasma-proteins.vue";
 

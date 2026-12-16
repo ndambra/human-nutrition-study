@@ -1,4 +1,8 @@
 <script setup lang="ts">
+import StudyToolCard from "~/components/ui/cards/study-tool-card.vue";
+import SubjectCard from "~/components/ui/cards/subject-card.vue";
+import { studyTools } from "~/utils/study-tools/study-tool-consts";
+
 const subjects = [
   {
     title: "Nutrient metabolism",
@@ -28,21 +32,6 @@ const subjects = [
     description: "Review the concepts and methods used to assess nutritional status.",
     link: "/nutritional-assessment",
     topics: [],
-  },
-];
-
-const studyTools = [
-  {
-    title: "Flashcards",
-    description: "Strengthen recall with focused question-and-answer practice.",
-    icon: "mdi-cards-outline",
-    link: "/study-tools/flashcards",
-  },
-  {
-    title: "Quizzes",
-    description: "Check your understanding with a quick knowledge check.",
-    icon: "mdi-help-circle-outline",
-    link: "/study-tools/quizzes",
   },
 ];
 </script>
@@ -113,67 +102,7 @@ const studyTools = [
           cols="12"
           md="4"
         >
-          <v-card
-            class="subject-card h-100 pa-5"
-            variant="outlined"
-            rounded="lg"
-          >
-            <div class="d-flex align-start ga-3 mb-4">
-              <v-avatar
-                color="primary"
-                variant="tonal"
-                rounded="lg"
-                size="46"
-              >
-                <v-icon :icon="subject.icon" />
-              </v-avatar>
-              <div>
-                <h3 class="text-h6 font-weight-bold">
-                  {{ subject.title }}
-                </h3>
-                <p class="text-body-2 text-medium-emphasis mt-1">
-                  {{ subject.description }}
-                </p>
-              </div>
-            </div>
-
-            <div v-if="subject.topics.length" class="topic-links">
-              <v-btn
-                v-for="topic in subject.topics"
-                :key="topic.title"
-                :to="topic.link"
-                variant="text"
-                color="primary"
-                size="small"
-                class="topic-link px-0"
-                append-icon="mdi-chevron-right"
-              >
-                {{ topic.title }}
-              </v-btn>
-            </div>
-            <div v-else class="topic-links">
-              <v-btn
-                variant="text"
-                color="primary"
-                size="small"
-                class="topic-link px-0"
-                append-icon="mdi-chevron-right"
-                :to="subject.link"
-              >
-                View assessment topics
-              </v-btn>
-            </div>
-            <v-divider class="my-4" />
-            <v-btn
-              :to="subject.link"
-              variant="text"
-              color="primary"
-              class="font-weight-bold px-0"
-              append-icon="mdi-arrow-right"
-            >
-              Open subject
-            </v-btn>
-          </v-card>
+          <SubjectCard :subject="subject" />
         </v-col>
       </v-row>
     </section>
@@ -205,36 +134,7 @@ const studyTools = [
           cols="12"
           sm="6"
         >
-          <v-card
-            :to="tool.link"
-            class="practice-card pa-5"
-            variant="tonal"
-            color="primary"
-            rounded="lg"
-          >
-            <div class="d-flex align-center ga-4">
-              <v-avatar
-                color="surface"
-                rounded="lg"
-                size="52"
-              >
-                <v-icon
-                  :icon="tool.icon"
-                  color="primary"
-                  size="28"
-                />
-              </v-avatar>
-              <div class="flex-grow-1">
-                <h3 class="text-h6 font-weight-bold">
-                  {{ tool.title }}
-                </h3>
-                <p class="text-body-2 mt-1">
-                  {{ tool.description }}
-                </p>
-              </div>
-              <v-icon icon="mdi-arrow-top-right" />
-            </div>
-          </v-card>
+          <StudyToolCard :tool="tool" />
         </v-col>
       </v-row>
       <v-btn
@@ -291,36 +191,5 @@ const studyTools = [
   align-items: flex-end;
   justify-content: space-between;
   gap: 16px;
-}
-
-.subject-card {
-  border-color: rgba(var(--v-theme-on-surface), 0.12);
-  transition:
-    transform 160ms ease,
-    box-shadow 160ms ease;
-}
-
-.subject-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(var(--v-theme-on-surface), 0.08);
-}
-
-.topic-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 14px;
-}
-
-.topic-link {
-  text-transform: none;
-}
-
-.practice-card {
-  height: 100%;
-  transition: transform 160ms ease;
-}
-
-.practice-card:hover {
-  transform: translateY(-2px);
 }
 </style>

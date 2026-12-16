@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import AppCard from "../ui/app-card.vue";
+import AppCard from "../ui/cards/app-card.vue";
 
 const lipids = [
   "digested by lipases from mouth, stomach, and small intestine",

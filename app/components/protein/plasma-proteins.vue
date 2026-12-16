@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import AppCard from "../ui/app-card.vue";
+import AppCard from "../ui/cards/app-card.vue";
 
 const albumin = [
   { title: "- 55% of total plasma proteins" },

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import AppCard from "../ui/app-card.vue";
+import AppCard from "../ui/cards/app-card.vue";
 import LipidAbsorption from "./lipid-absorption.vue";
 import LipidDigestion from "./lipid-digestion.vue";
 import LipidTransport from "./lipid-transport.vue";
