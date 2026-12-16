@@ -21,7 +21,4 @@ logs
 .env.*
 !.env.example
 
-# vscode
-.vscode
-
 service-account.json
