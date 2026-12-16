@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { useDisplay, useTheme } from "vuetify";
+import { useTheme } from "vuetify";
 
 const theme = useTheme();
-const { mdAndUp } = useDisplay();
+// const { mdAndUp } = useDisplay();
 const drawer = ref(false);
 const navigationSections = [
   {
@@ -24,8 +24,6 @@ const navigationSections = [
   },
 ];
 
-const user = "ndambra";
-
 const toggleIcon = computed(() => {
   return theme.current.value.dark ? "mdi-weather-sunny" : "mdi-moon-waning-crescent";
 });
@@ -45,7 +43,7 @@ function toggleTheme() {
     <v-app-bar
       flat
       class="app-header px-2 px-md-5"
-      :color="mdAndUp ? 'surface' : 'primary'"
+      color="primary"
     >
       <template #prepend>
         <v-app-bar-nav-icon @click.stop="drawer = !drawer" />
@@ -66,15 +64,15 @@ function toggleTheme() {
           @click="toggleTheme"
         />
         <v-btn
-          v-if="!user"
+          variant="elevated"
           prepend-icon="mdi-account"
-          rounded="sm"
+          rounded="md"
           color="secondary"
           to="/login"
         >
           Login
         </v-btn>
-        <v-btn
+        <!-- <v-btn
           v-else
           variant="elevated"
           rounded="md"
@@ -82,8 +80,8 @@ function toggleTheme() {
           class="text-none"
         >
           <v-icon start icon="mdi-account-circle-outline" />
-          {{ user }}
-        </v-btn>
+          Login
+        </v-btn> -->
       </template>
     </v-app-bar>
     <v-navigation-drawer
@@ -178,5 +176,6 @@ function toggleTheme() {
 
 .app-main {
   min-height: 100vh;
+  max-width: 1440px;
 }
 </style>
