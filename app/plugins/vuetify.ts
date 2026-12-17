@@ -4,7 +4,7 @@ import "vuetify/styles";
 
 export default defineNuxtPlugin((nuxtApp) => {
   const vuetify = createVuetify({
-    ssr: true, // Crucial for proper Nuxt Server-Side Rendering
+    ssr: true,
     theme: {
       defaultTheme: "lightTheme",
       themes: {

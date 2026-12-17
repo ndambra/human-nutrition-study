@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { getQuestions } from "~/utils/study-tools/quiz-questions";
+
 const route = useRoute();
 
 const currQuestion = ref(0);
