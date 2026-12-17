@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { getFlashcards } from "~/utils/study-tools/flashcards";
+
 const route = useRoute();
 
 const id = computed(() => {

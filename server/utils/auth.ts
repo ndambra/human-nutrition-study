@@ -11,7 +11,13 @@ export const auth = betterAuth({
   }),
   advanced: {
     database: {
-      generateId: false, // "serial" for auto-incrementing numeric IDs
+      generateId: false,
+    },
+  },
+  socialProviders: {
+    github: {
+      clientId: env.GITHUB_CLIENT_ID as string,
+      clientSecret: env.GITHUB_CLIENT_SECRET as string,
     },
   },
 });

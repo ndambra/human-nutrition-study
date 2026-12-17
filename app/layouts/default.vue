@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useTheme } from "vuetify";
 
+import AuthBtn from "~/components/ui/auth-btn.vue";
+
 const theme = useTheme();
 // const { mdAndUp } = useDisplay();
 const drawer = ref(false);
@@ -63,25 +65,7 @@ function toggleTheme() {
           aria-label="Toggle color theme"
           @click="toggleTheme"
         />
-        <v-btn
-          variant="elevated"
-          prepend-icon="mdi-account"
-          rounded="md"
-          color="secondary"
-          to="/login"
-        >
-          Login
-        </v-btn>
-        <!-- <v-btn
-          v-else
-          variant="elevated"
-          rounded="md"
-          color="secondary"
-          class="text-none"
-        >
-          <v-icon start icon="mdi-account-circle-outline" />
-          Login
-        </v-btn> -->
+        <AuthBtn />
       </template>
     </v-app-bar>
     <v-navigation-drawer
@@ -176,6 +160,6 @@ function toggleTheme() {
 
 .app-main {
   min-height: 100vh;
-  max-width: 1440px;
+  /* max-width: 1440px; */
 }
 </style>
