@@ -1,15 +1,11 @@
 <script lang="ts" setup>
-import { createAuthClient } from "better-auth/client";
+import { useAuthStore } from "~/stores/auth";
 
-const authClient = createAuthClient();
-const loading = ref(false);
+const authStore = useAuthStore();
+const isLoading = authStore.loading;
 
-async function signIn() {
-  loading.value = true;
-  await authClient.signIn.social({
-    provider: "github",
-    callbackURL: "/",
-  });
+function signIn() {
+  authStore.signIn();
 }
 </script>
 
@@ -19,8 +15,8 @@ async function signIn() {
     prepend-icon="mdi-github"
     rounded="md"
     color="secondary"
-    :disabled="loading"
-    :loading="loading"
+    :disabled="isLoading"
+    :loading="isLoading"
     @click="signIn"
   >
     Login with GitHub
