@@ -2,10 +2,6 @@
 import { useAuthStore } from "~/stores/auth";
 
 const authStore = useAuthStore();
-
-function signIn() {
-  authStore.signIn();
-}
 </script>
 
 <template>
@@ -45,14 +41,14 @@ function signIn() {
   <v-btn
     v-else
     variant="elevated"
-    prepend-icon="mdi-github"
+    prepend-icon="mdi-login"
     rounded="md"
     color="secondary"
     :disabled="authStore.loading"
     :loading="authStore.loading"
-    @click="signIn"
+    to="/login"
   >
-    Login with GitHub
+    Login
   </v-btn>
 </template>
 
