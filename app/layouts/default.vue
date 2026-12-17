@@ -3,8 +3,10 @@ import { useTheme } from "vuetify";
 
 import AuthBtn from "~/components/ui/auth-btn.vue";
 
+const authStore = useAuthStore();
+await authStore.init();
+
 const theme = useTheme();
-// const { mdAndUp } = useDisplay();
 const drawer = ref(false);
 const navigationSections = [
   {
