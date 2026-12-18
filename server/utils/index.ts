@@ -9,7 +9,7 @@ const proxyDispatcher = new EnvHttpProxyAgent();
 const directDispatcher = new Agent();
 
 const client = createClient({
-  url: env.TURSO_DATABASE_URL, // http://127.0.0.1:8080
+  url: env.TURSO_DATABASE_URL,
   authToken: env.TURSO_AUTH_TOKEN,
   fetch: (input: RequestInfo, init: RequestInit | undefined) => {
     const urlStr = input instanceof Request ? input.url : String(input);

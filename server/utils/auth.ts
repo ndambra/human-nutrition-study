@@ -14,6 +14,9 @@ export const auth = betterAuth({
       generateId: false,
     },
   },
+  emailAndPassword: {
+    enabled: true,
+  },
   socialProviders: {
     github: {
       clientId: env.GITHUB_CLIENT_ID as string,

@@ -1,31 +1,11 @@
 <script lang="ts" setup>
+import LoginForm from "~/components/ui/login-form.vue";
+
 const tab = ref("login");
-const email = ref("");
-const password = shallowRef("");
-
-const emailRules = [
-  (value: string) => {
-    if (value)
-      return true;
-    return "You must enter an email.";
-  },
-];
-
-const pwdRules = [
-  (value: string) => {
-    if (value)
-      return true;
-    return "You must enter an email.";
-  },
-];
-
-function login() {
-  console.log("Login");
-}
 </script>
 
 <template>
-  <v-container class="w-75">
+  <v-container class="w-50 mt-4">
     <v-card>
       <v-tabs
         v-model="tab"
@@ -45,36 +25,14 @@ function login() {
         <v-tabs-window-item value="login">
           <v-container
             class="pa-10"
-            color="purple"
             fluid
           >
-            <v-form @submit.prevent="login">
-              <v-text-field
-                v-model="email"
-                :rules="emailRules"
-                label="Email"
-                variant="solo-filled"
-              />
-              <v-password-input
-                v-model="password"
-                label="Password"
-                :rules="pwdRules"
-                variant="solo-filled"
-              />
-              <v-btn
-                class="mt-2"
-                type="submit"
-                block
-                color="secondary"
-              >
-                Submit
-              </v-btn>
-            </v-form>
+            <LoginForm :type="tab" />
           </v-container>
         </v-tabs-window-item>
         <v-tabs-window-item value="signup">
-          <v-container class="pa-5" color="orange">
-            Two
+          <v-container class="pa-10">
+            <LoginForm :type="tab" />
           </v-container>
         </v-tabs-window-item>
       </v-tabs-window>
